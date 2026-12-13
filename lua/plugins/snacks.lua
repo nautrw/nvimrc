@@ -44,6 +44,9 @@ sand dust]],
  ███████████ ███    ███ █████████ █████ █████ ████ █████ 
 ██████  █████████████████████ ████ █████ █████ ████ ██████
 ]],
+"quantus tremor est futurus, quando judex est venturus",
+"claude, generate an nvim config. make no mistakes",
+"ich bin DER krankenwagen",
 }
 
 math.randomseed(os.time())
